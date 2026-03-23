@@ -1,10 +1,10 @@
 {
-	"token": "Bot Token",
-	"clientId": "Client Id",
+	"token": "MTQ4NTYzNTI3OTQ0MzMyOTA3NA.GMbk6o.pnIHAujR3rw18GYwJ9OYP7tKsqiMECvZioUI6M",
+	"clientId": "1138767531453194322",
 	"guildId": "Guild Id",
 	"geniusApiToken": "Genius API Token",
-	"prefix": "-",
-	"mongodbURI": "Mongodb URI",
+	"prefix": "f!",
+	"mongodbURI": "mongodb+srv://fbiutil:<db_password>@cluster0.apctr8b.mongodb.net/?appName=Cluster0",
 	"levelChannelId" : "Level Channel Id",
 	"logChannelId" : "Log Channel Id",
 	"clientColor" : "2f3136"
